@@ -13,5 +13,7 @@ the browser. It uses only HTML and CSS, without JavaScript.
 To use it, open `index.html` in a browser. The font file
 `Px437_IBM_DOS_ISO9.ttf` must be in the same directory.
 
+![screenshot](./screenshot.png)
+
 Font reference: [IBM DOS ISO9 - The Ultimate Oldschool PC Font Pack](
 https://int10h.org/oldschool-pc-fonts/fontlist/font?ibm_dos_iso9).
